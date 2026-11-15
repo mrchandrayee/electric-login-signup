@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071019">
+  <title>Electric Login &amp; Signup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-heading">Electric Login &amp; Signup</header>
+
+  <main class="auth-shell">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <section class="auth-card" aria-live="polite">
+      <div class="brand-mark" aria-hidden="true"><span id="brandSymbol">ϟ</span></div>
+
+      <div class="form-view login-view active" id="loginView">
+        <h1>Welcome Back</h1>
+        <p class="subtitle">Sign in to access your account</p>
+
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="loginEmail">Email Address</label>
+            <input id="loginEmail" name="email" type="email" autocomplete="email" placeholder="Email Address" required>
+          </div>
+          <div class="field password-field">
+            <label for="loginPassword">Password</label>
+            <input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Password" required>
+            <button class="visibility-toggle" type="button" data-target="loginPassword" aria-label="Show password"><span></span></button>
+          </div>
+
+          <div class="form-options">
+            <label class="check-label"><input type="checkbox" id="remember"> <span>Remember me</span></label>
+            <button class="text-button" id="forgotButton" type="button">Forgot Password?</button>
+          </div>
+
+          <button class="primary-button" type="submit">SIGN IN</button>
+          <p class="feedback" id="loginFeedback" role="status"></p>
+        </form>
+
+        <div class="separator"><span>OR CONTINUE WITH</span></div>
+        <div class="social-row">
+          <button type="button" class="social-button" data-provider="Google">Google</button>
+          <button type="button" class="social-button" data-provider="Apple">Apple</button>
+          <button type="button" class="social-button" data-provider="GitHub">GitHub</button>
+        </div>
+
+        <p class="switch-copy">Don't have an account? <button class="text-button switch-button" type="button" data-show="signup">Create Account</button></p>
+      </div>
+
+      <div class="form-view signup-view" id="signupView">
+        <h1>Create Account</h1>
+        <p class="subtitle">Join us and start your journey</p>
+
+        <form id="signupForm" novalidate>
+          <div class="field">
+            <label for="fullName">Full Name</label>
+            <input id="fullName" name="name" type="text" autocomplete="name" placeholder="Full Name" required>
+          </div>
+          <div class="field">
+            <label for="signupEmail">Email Address</label>
+            <input id="signupEmail" name="email" type="email" autocomplete="email" placeholder="Email Address" required>
+          </div>
+          <div class="field password-field">
+            <label for="signupPassword">Create Password</label>
+            <input id="signupPassword" name="password" type="password" autocomplete="new-password" placeholder="Create Password" required minlength="6">
+            <button class="visibility-toggle" type="button" data-target="signupPassword" aria-label="Show password"><span></span></button>
+          </div>
+          <div class="field password-field">
+            <label for="confirmPassword">Confirm Password</label>
+            <input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Confirm Password" required>
+            <button class="visibility-toggle" type="button" data-target="confirmPassword" aria-label="Show password"><span></span></button>
+          </div>
+
+          <label class="terms-label">
+            <input id="terms" type="checkbox">
+            <span>I agree to the <a href="#terms">Terms &amp; Conditions</a> and <a href="#privacy">Privacy Policy</a>.</span>
+          </label>
+
+          <button class="primary-button" type="submit">CREATE ACCOUNT</button>
+          <p class="feedback" id="signupFeedback" role="status"></p>
+        </form>
+
+        <p class="switch-copy signup-switch">Already have an account? <button class="text-button switch-button" type="button" data-show="login">Sign In</button></p>
+      </div>
+    </section>
+    <p class="bottom-caption">Electric authentication UI · Neon cyan interaction</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
